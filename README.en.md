@@ -79,7 +79,7 @@
 <sub>Auto-synced daily via GitHub Actions</sub>
 
 <!-- RECENT_PROJECTS:START -->
-- [**Emby**](https://github.com/haoch1/Emby) · `Go` · <sub>2026/12/02</sub><br /><sub>面向 Windows x64 的 Emby / Jellyfin 桌面播放器，基于 Go、Wails v3、Svelte 5 与原生 libmpv 内核构建。</sub>
+- [**Emby**](https://github.com/haoch1/Emby) · `Go` · <sub>2026/12/03</sub><br /><sub>面向 Windows x64 的 Emby / Jellyfin 桌面播放器，基于 Go、Wails v3、Svelte 5 与原生 libmpv 内核构建。</sub>
 - [**Shell**](https://github.com/haoch1/Shell) · `Go` · <sub>2026/12/02</sub><br /><sub>面向 Windows 的轻量原生 SSH / SFTP 桌面客户端（Go + Wails）—— 多窗分屏、通用配置导入、端口转发、状态监控、系统托盘与 MCP / AI Agent 桥接。</sub>
 - [**CloudSeed**](https://github.com/haoch1/CloudSeed) · `TypeScript` · <sub>2026/12/01</sub><br /><sub>自托管 Cloudflare DNS 与 R2 对象存储控制台｜基于官方 Kumo 设计系统，支持多账号加密管理、浏览器并发直传预览与 Docker 一键部署</sub>
 - [**userscripts**](https://github.com/haoch1/userscripts) · `JavaScript` · <sub>2026/11/30</sub><br /><sub>轻量化 Tampermonkey 用户脚本集合：Speedtest Pure（测速页精简、默认单连接与 IP 遮挡）与 YouTube Plus（自动最高画质、详细统计 MB/s 换算、评论区强制简体中文翻译）</sub>
