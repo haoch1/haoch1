@@ -79,12 +79,12 @@
 <sub>Auto-synced daily via GitHub Actions</sub>
 
 <!-- RECENT_PROJECTS:START -->
+- [**SeekFeed**](https://github.com/haoch1/SeekFeed) · `TypeScript` · <sub>2026/12/06</sub><br /><sub>面向 NodeSeek 社区的轻量级自托管监控与分析平台，提供 RSS 实时采集、关键词订阅、Telegram 通知与多维统计分析，基于 Bun、Hono 与 SQLite。</sub>
+- [**dlsink**](https://github.com/haoch1/dlsink) · `Shell` · <sub>2026/12/06</sub><br /><sub>极简 Linux 后台定时单向下载刷流量脚本（默认北京时间，流量与速率可自定义，零磁盘残留）</sub>
+- [**singbox**](https://github.com/haoch1/singbox) · `Shell` · <sub>2026/12/05</sub><br /><sub>面向 Linux 的 sing-box 服务端节点管理脚本，支持 VLESS Reality、Shadowsocks 2022、AnyTLS 与 Snell v5，提供事务化配置校验、服务生命周期控制及核心自动更新</sub>
 - [**lightsail-panel**](https://github.com/haoch1/lightsail-panel) · `JavaScript` · <sub>2026/12/05</sub><br /><sub>Amazon Lightsail 自托管中文管理面板，支持多账户跨区域实例管理、网页 SSH 终端、静态 IP 与防火墙、按日流量图表、阈值自动关机及 Telegram 通知，极简黑白设计，适配桌面与移动端。</sub>
 - [**aliyun-panel**](https://github.com/haoch1/aliyun-panel) · `JavaScript` · <sub>2026/12/05</sub><br /><sub>阿里云 ECS 自托管中文管理面板，支持实例自动保活、共享流量阈值保护、每日定时开关机、账单与余额查询及 Telegram 通知，极简黑白设计，适配桌面与移动端，提供 amd64/arm64 Docker 镜像。</sub>
 - [**Trio**](https://github.com/haoch1/Trio) · `TypeScript` · <sub>2026/12/04</sub><br /><sub>Trio · 红利低波 50 · 标普 500 · 纳指 100 场外定投决策</sub>
-- [**Emby**](https://github.com/haoch1/Emby) · `Go` · <sub>2026/12/04</sub><br /><sub>面向 Windows x64 的 Emby / Jellyfin 桌面播放器，基于 Go、Wails v3、Svelte 5 与原生 libmpv 内核构建。</sub>
-- [**Shell**](https://github.com/haoch1/Shell) · `Go` · <sub>2026/12/02</sub><br /><sub>面向 Windows 的轻量原生 SSH / SFTP 桌面客户端（Go + Wails）—— 多窗分屏、通用配置导入、端口转发、状态监控、系统托盘与 MCP / AI Agent 桥接。</sub>
-- [**CloudSeed**](https://github.com/haoch1/CloudSeed) · `TypeScript` · <sub>2026/12/01</sub><br /><sub>自托管 Cloudflare DNS 与 R2 对象存储控制台｜基于官方 Kumo 设计系统，支持多账号加密管理、浏览器并发直传预览与 Docker 一键部署</sub>
 <!-- RECENT_PROJECTS:END -->
 
 ---
